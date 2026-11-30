@@ -1,0 +1,6 @@
+{
+  "name": "BizMate AI",
+  "description": "Your Smart Business Partner — Free bilingual (Hindi & English) AI-powered business assistant for students, beginners, entrepreneurs, and small business owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
